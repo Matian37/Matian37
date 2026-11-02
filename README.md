@@ -15,6 +15,3 @@ CS Student at University of Warsaw, Software Developer, Competitive Programmer
 - **Databases & Messaging**: PostgreSQL, NATS
 - **Infrastructure & CI/CD**: Docker, Linux, Github Actions
 - **Testing tools**: Testcontainers, Pytest, Testify
-
-## 📫 **Contact**
-**Email:** [mateusz.pietrowcow@gmail.com](mailto:mateusz.pietrowcow@gmail.com)
