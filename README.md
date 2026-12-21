@@ -1,6 +1,6 @@
 # Cześć, I'm Mateusz 👋
 
-CS Student at University of Warsaw, Software Developer, Competitive Programmer
+CS Student at University of Warsaw, Competitive Programmer
 
 ## 👨‍💻 Competitive Programming Highlights
 
