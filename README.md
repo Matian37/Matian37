@@ -7,11 +7,10 @@ CS Student at University of Warsaw, Software Developer, Competitive Programmer
 - **XXXI Polish Olympiad in Informatics:** Finalist
 - **Potyczki Algorytmiczne 2025:** 83rd place
 - **Potyczki Algorytmiczne 2024:** 154th place
-- **Codeforces:** [link to profile](https://codeforces.com/profile/Matian)
 
 ## 🖥️ Tech Stack
 
 - **Languages**: Go, Python
-- **Databases & Messaging**: PostgreSQL, NATS
+- **Databases**: SQL, PostgreSQL
 - **Infrastructure & CI/CD**: Docker, Linux, Github Actions
 - **Testing tools**: Testcontainers, Pytest, Testify
