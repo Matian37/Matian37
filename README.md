@@ -9,8 +9,6 @@ CS Student at University of Warsaw, Competitive Programmer
 - **Potyczki Algorytmiczne 2024:** 154th place
 
 ## 🖥️ Tech Stack
-
-- **Languages**: Go, Python, SQL
+- **Programming Languages**: Go, Python, SQL
 - **Databases & Messaging**: PostgreSQL, NATS
-- **Infrastructure & CI/CD**: Docker, Linux, Github Actions
-- **Testing tools**: Testcontainers, Pytest, Testify
+- **Frameworks & Tools**: Git, Docker, Linux, GitHub Actions, Pytest, Testcontainers, FastAPI
