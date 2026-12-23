@@ -11,4 +11,4 @@ CS Student at University of Warsaw, Competitive Programmer
 ## 🖥️ Tech Stack
 - **Programming Languages**: Go, Python, SQL
 - **Databases & Messaging**: PostgreSQL, NATS
-- **Frameworks & Tools**: Git, Docker, Linux, GitHub Actions, Pytest, Testcontainers, FastAPI
+- **Frameworks & Tools**: Git, Docker, Linux, GitHub Actions, FastAPI, Pytest, Testcontainers
